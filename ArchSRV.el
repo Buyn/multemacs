@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: nil; -*-
 ;; * set MONITORS FRAME
 ;; ** MONITOR 0 FRAME LEFT POSITION LIST
 (setq buyn-monitr-0-position-7 '(0		 337))
